@@ -7,7 +7,10 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
 
 household_power_consumption.txt
+
+.env
+.ipynb_checkpoints/
 
